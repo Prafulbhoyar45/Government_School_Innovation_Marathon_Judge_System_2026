@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-900: #0f172a;
+  --color-royal-600: #2563eb;
+  --color-gold-500: #eab308;
+  --color-gold-100: #fef9c3;
+  --color-neutral-50: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-neutral-50);
+}
+
+.theme-young {
+  background: linear-gradient(135deg, #4338ca, #1e3a8a);
+  min-height: 100vh;
+}
+
+.theme-executive {
+  background: #0f172a;
+  min-height: 100vh;
+}
+
+.theme-executive h1,
+.theme-executive h2,
+.theme-executive h3,
+.theme-executive h4,
+.theme-executive .page-heading,
+.theme-executive .section-heading {
+  color: white;
+}
+
+.theme-executive p.section-subtext {
+  color: #cbd5e1;
+}
+
+.theme-executive .bg-white h1,
+.theme-executive .bg-white h2,
+.theme-executive .bg-white h3,
+.theme-executive .bg-white h4,
+.theme-executive .bg-white .section-heading {
+  color: #1f2937;
+}
+
+.theme-young h1,
+.theme-young h2,
+.theme-young h3,
+.theme-young h4,
+.theme-young .page-heading,
+.theme-young .section-heading {
+  color: white;
+}
+
+.theme-young p.section-subtext {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Custom Range Slider */
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  cursor: pointer;
+  margin-top: -9px;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 6px;
+  cursor: pointer;
+  background: #e2e8f0;
+  border-radius: 9999px;
+}
+
+input[type=range]:focus {
+  outline: none;
+}
